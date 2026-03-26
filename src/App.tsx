@@ -121,35 +121,6 @@ const App = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const stats = [
-    { 
-      label: 'GESTORES PÚBLICOS INELEGÍVEIS EM RAZÃO DE CONTAS REJEITADAS NO TCU', 
-      value: '414', 
-      color: 'text-red-400',
-      group: 'Números de 2024'
-    },
-    { 
-      label: 'GESTORES PÚBLICOS INELEGÍVEIS EM RAZÃO DE CONTAS REJEITADAS NO TCE-BA', 
-      value: '597', 
-      color: 'text-red-400',
-      group: 'Números de 2024'
-    },
-    { 
-      label: 'PARECERES PRÉVIOS PELA REJEIÇÃO DE CONTAS', 
-      value: '584', 
-      color: 'text-red-400',
-      subtext: '(DESTES, 267 EMBASARAM REPRESENTAÇÃO AO PGJ)',
-      group: 'Histórico 2017-2024 (TCM)'
-    },
-    { 
-      label: 'DECISÕES QUE GERAVAM INELEGIBILIDADE AOS PRESIDENTES DE CÂMARA', 
-      value: '53', 
-      color: 'text-red-400',
-      subtext: '(DESTAS, 15 EMBASARAM REPRESENTAÇÃO À PGJ)',
-      group: 'Histórico 2017-2024 (TCM)'
-    },
-  ];
-
   const pillars = [
     {
       title: "Escritório Álvaro Ferreira",
@@ -182,7 +153,7 @@ const App = () => {
     {
       date: "23-fev.",
       title: "METODOLOGIA DO TRABALHO JURÍDICO DE PROTEÇÃO AOS GESTORES.",
-      description: "Acelerado o trabalho de organização da metodologia do trabalhos jurídico de proteção a gestores, com a ambição de conter todos os riscos de acusação de ilícito penal, improbidade e geração de inelegibilidade. Todo o fluxo dos trabalhos já definidos.",
+      description: "Acelerado o trabalho de organização da metodologia dos trabalhos jurídicos de proteção a gestores, com a ambição de conter todos os riscos de acusação de ilícito penal, improbidade e geração de inelegibilidade. Todo o fluxo dos trabalhos já definidos.",
       result: "Este trabalho é continuado, demanda aparato tecnológico de rastreamento, pessoal devidamente capacitado. Ainda está se desenvolvendo com poucas pessoas, necessitando de incremento orçamentário para avançar.",
       icon: <Shield className="w-5 h-5" />,
     },
@@ -196,7 +167,7 @@ const App = () => {
     {
       date: "27-fev.",
       title: "REUNIÕES EM SALVADOR",
-      description: "Além da pauta oficial da viagem para diligenciar MS e provocar o NACP, foi aproveitado a viagem para adotar providências para definição de endereço e estrutura do escritório da capital e reestruturação do INAM",
+      description: "Além da pauta oficial da viagem para diligenciar MS e provocar o NACP, foi aproveitado a viagem para adotar providências para definição de endereço e estrutura do escritório da capital, além da reestruturação do INAM",
       result: "Ficou basicamente alinhado o local de funcionamento e os critérios para arregimentação da equipe. Também foi combinado quem se encarregaria de fazer alterações no estatuto do INAM",
       icon: <MapPin className="w-5 h-5" />,
     },
@@ -231,21 +202,21 @@ const App = () => {
     {
       date: "9-mar.",
       title: "FORMAÇÃO DE EQUIPE DE INVESTIGAÇÃO DE PÚBLICO ALVO",
-      description: "Foi definido um grupo de pessoas encarregadas de fazer o levantamento de nomes, telefones, WhatsApp, Instagram e facebook de prefeitos, vices vereadores, secretários e principais lideranças de oposição dos 417 municípios da Bahia",
-      result: "O serviço ainda caminha com certa lentidão em função da necessidade da utilização de apoio tecnológico para acelerar as investigações e os rastreamentos. Por enquanto tem se buscado avançar com pesquisas rudimentares.",
+      description: "Foi definido um grupo de pessoas encarregadas de fazer o levantamento de nomes, telefones, WhatsApp, E-mails, Instagram e facebook de prefeitos, vices, vereadores, secretários e principais lideranças de oposição dos 417 municípios da Bahia.",
+      result: "O serviço ainda caminha com certa lentidão em função da necessidade da utilização de apoio tecnológico para acelerar as investigações e os rastreamentos. Por enquanto tem se buscado avançar com pesquisas manuais.",
       icon: <Users className="w-5 h-5" />,
     },
     {
       date: "10-mar.",
       title: "REDES SOCIAIS E IMPULSIONAMENTOS.",
-      description: "Concluída a etapa inicial de endereços nas redes sociais com uma já tímida divulgação via Instagram, Facebook e Google Ads com vista à divulgação e consolidação do projeto.",
+      description: "Concluída a etapa inicial de endereços nas redes sociais com uma pequena divulgação via Instagram, Facebook e Google Ads com vista à consolidação do projeto.",
       result: "Montada a metodologia do trabalho de proteção jurídica aos gestores, definida uma equipe inicial responsável, formada a base para que o INAM se efetive na capacitação das equipes, a divulgação pelas redes será a forma principal de disseminação do projeto.",
       icon: <TrendingUp className="w-5 h-5" />,
     },
     {
       date: "11-mar.",
       title: "CONSTRUÇÃO DO ALICERCE NA CAPITAL",
-      description: "Entre os dias 11 e 18 de março foram realizadas várias reuniões na capital com vistas a firmar compromissos com parceiros para parcerias na áreas de capacitação, definição da sede o escritório físico e a fixação do endereço e estrutura básica do INAM",
+      description: "Entre os dias 11 e 18 de março foram realizadas várias reuniões na capital com vistas a firmar compromissos com profissionais estratégicos para parcerias na áreas de capacitação. Também, foram adotadas iniciativas para a definição da sede o escritório físico e a fixação do endereço e estrutura básica do INAM",
       result: "Alinhou-se satisfatoriamente a definição do escritório, com data de 31 de março para celebração do compromisso. Quanto às parcerias para promoção das capacitações através do INAM, envolver-se-á múltiplos aliados e continuarão se desenrolando.",
       icon: <Building2 className="w-5 h-5" />,
     },
@@ -259,8 +230,8 @@ const App = () => {
     {
       date: "20-mar.",
       title: "Consolidação e Avanço Estratégico",
-      description: "Iniciamos agora a fase de expansão da influência institucional e articulação para garantir a governabilidade.",
-      result: "Prontidão operacional plena e ativação das conexões estratégicas fundamentais para o sucesso da gestão.",
+      description: "Iniciamos agora a fase de expansão da influência institucional para garantir resultados exitoso.",
+      result: "Prontidão operacional plena e ativação das conexões estratégicas fundamentais para o sucesso do projeto.",
       icon: <TrendingUp className="w-5 h-5" />,
     }
   ];
@@ -288,7 +259,6 @@ const App = () => {
           <div className="flex flex-col gap-8 text-center">
             <a href="#" onClick={() => setIsMenuOpen(false)} className="text-3xl font-bold hover:text-[#c5a059] transition-colors uppercase tracking-tighter">Apresentação</a>
             <a href="#agenda" onClick={() => setIsMenuOpen(false)} className="text-3xl font-bold hover:text-[#c5a059] transition-colors uppercase tracking-tighter">O que já fizemos</a>
-            <a href="#stats" onClick={() => setIsMenuOpen(false)} className="text-3xl font-bold hover:text-[#c5a059] transition-colors uppercase tracking-tighter">Os Números</a>
             <a href="#solucao" onClick={() => setIsMenuOpen(false)} className="text-3xl font-bold hover:text-[#c5a059] transition-colors uppercase tracking-tighter">Solução</a>
           </div>
         </motion.div>
@@ -349,87 +319,7 @@ const App = () => {
         </div>
       </section>
 
-      {/* Manifesto Section */}
-      <section className="pb-8 md:pb-12 bg-[#0a1128]">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl">
-            <div className="h-px w-20 bg-[#c5a059] mb-8"></div>
-            <p className="text-xl md:text-3xl text-slate-200 leading-snug md:leading-relaxed font-light tracking-tight">
-              O projeto nasce da compreensão de que <span className="text-[#c5a059] font-medium">governar, nos tempos atuais, exige muito mais do que boas intenções</span> e capacidade administrativa. Exige proteção institucional, articulação política qualificada e segurança jurídica permanente para que o gestor público possa decidir, executar e liderar sem receios indevidos.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Redesigned Highlight Sections */}
-      <section className="pt-8 pb-12 bg-[#0a1128] relative">
-        <div className="container mx-auto px-6 space-y-8">
-          {/* Highlight 1 - Speech Bubble Style */}
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="max-w-5xl mx-auto relative"
-          >
-            <div className="bg-gradient-to-br from-[#16213e] to-[#0a1128] border-2 border-[#c5a059] p-10 md:p-16 rounded-[2rem] md:rounded-[3rem] shadow-[0_0_50px_rgba(197,160,89,0.15)] relative z-10">
-              <div className="absolute -top-6 -left-6 w-16 h-16 bg-[#c5a059] rounded-full flex items-center justify-center shadow-lg">
-                <FileText className="text-[#0a1128] w-8 h-8" />
-              </div>
-              <p className="text-xl md:text-3xl text-white leading-relaxed font-medium italic tracking-tight text-center">
-                "Propõe-se, assim, a construção de uma atuação integrada e estratégica entre os campos jurídico, político e técnico-administrativo, voltada à proteção dos gestores municipais, ao fortalecimento de alianças políticas sólidas e à elevação do padrão de governança local, assegurando estabilidade, credibilidade e eficiência às administrações públicas."
-              </p>
-              {/* Speech bubble tail */}
-              <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 w-12 h-12 bg-[#0a1128] border-r-2 border-b-2 border-[#c5a059] rotate-45 z-0"></div>
-            </div>
-          </motion.div>
-
-          {/* Highlight 2 */}
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="max-w-5xl mx-auto bg-[#16213e]/30 border border-slate-800 p-10 md:p-16 rounded-2xl shadow-xl"
-          >
-            <p className="text-lg md:text-xl text-slate-400 leading-relaxed text-center">
-              A iniciativa será conduzida de forma coordenada pelo <span className="text-[#c5a059] font-bold">Escritório Álvaro Ferreira Advogados e Consultores</span>, responsável pela atuação jurídica preventiva e defensiva; por <span className="text-[#c5a059] font-bold text-2xl mx-1">Augusto Castro</span>, na articulação política e nas relações institucionais; e pelo <span className="text-[#c5a059] font-bold">Instituto de Administração Municipal – INAM</span>, concebido como instrumento técnico e estratégico de capacitação de equipes, organização de processos e qualificação da gestão.
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Stats Section */}
-      <section id="stats" className="py-2 md:py-10 bg-slate-900/50 border-y border-slate-800">
-        <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {stats.map((stat, i) => (
-              <div key={i} className="bg-[#16213e]/30 p-6 rounded-2xl border border-slate-800 flex flex-col justify-between group hover:border-[#c5a059]/30 transition-all">
-                <div>
-                  <div className="text-xs font-bold text-[#c5a059] uppercase tracking-widest mb-4 opacity-70">
-                    {stat.group}
-                  </div>
-                  <div className={`text-4xl font-bold mb-4 ${stat.color} group-hover:scale-105 transition-transform duration-500`}>
-                    {stat.value}
-                  </div>
-                  <div className="text-slate-300 uppercase tracking-tight text-[10px] font-bold leading-tight">
-                    {stat.label}
-                  </div>
-                </div>
-                {stat.subtext && (
-                  <div className="mt-4 pt-4 border-t border-slate-800 text-[9px] text-slate-500 italic font-medium">
-                    {stat.subtext}
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-          <p className="text-center mt-12 text-slate-500 text-sm max-w-2xl mx-auto italic">
-            Dados compilados de tribunais de contas (TCU, TCE, TCM) evidenciam a vulnerabilidade do sistema e a necessidade de proteção profissional.
-          </p>
-          <ScrollIndicator />
-        </div>
-      </section>
+      <ScrollIndicator />
 
       {/* Solutions Pillars */}
       <section id="solucao" className="py-2 md:py-12">
